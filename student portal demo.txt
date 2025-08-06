@@ -1,0 +1,12 @@
+# Student Portal Demo
+
+This is a basic demo of a Student Portal application built for educational purposes.
+
+## 💡 Features
+
+- Student Login
+- Dashboard with Courses
+- View Grades
+- Profile Page
+- Notifications
+- Logout functionalityl
